@@ -7,6 +7,7 @@ import GalleryIcon from "@/icons/gallery.svg";
 import AcademicIcon from "@/icons/academic.svg";
 import MembersIcon from "@/icons/members.svg";
 import AchievementsIcon from "@/icons/achievements.svg";
+import ZenithLogo from "@/images/zenith-logo.svg";
 
 interface Props {
 	activeTab?: RootRoutesValues | undefined;
@@ -48,6 +49,15 @@ const routeIcons = {
 		}
 	</ul>
 	</nav>
+	<div class={styles.header_logo_wrapper}>
+		<a
+			href={RootRoutes.get("Home")}
+			class={styles.header_title_link}
+			aria-label={Strings.SiteTitle}
+		>
+			<ZenithLogo class={styles.header_logo} />
+		</a>
+	</div>
 	<div class={styles.header_title}>
 		<a
 			data-text={Strings.SiteTitle.toUpperCase()}
