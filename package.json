@@ -22,7 +22,7 @@
 		"@icons-pack/react-simple-icons": "^13.16.0",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
-		"@vercel/speed-insights": "^2.1.0",
+		"@vercel/speed-insights": "^2.1.1",
 		"astro": "^7.4.12",
 		"astro-compress": "^2.4.3",
 		"lucide-react": "^1.61.0",
